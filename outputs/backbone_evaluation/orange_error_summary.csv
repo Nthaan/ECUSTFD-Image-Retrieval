@@ -1,0 +1,24 @@
+Backbone,Scenario,Retrieved Category,Frequency
+ResNet50,Original,pear,76
+MobileNetV2,Original,pear,69
+ResNet34,Original,pear,54
+ResNet50,Cropped,lemon,48
+MobileNetV2,Cropped,lemon,41
+ResNet34,Cropped,lemon,40
+MobileNetV2,Original,mango,12
+ResNet34,Cropped,mango,8
+MobileNetV2,Cropped,pear,6
+ResNet50,Cropped,mango,6
+ResNet34,Original,mango,5
+ResNet34,Original,apple,5
+ResNet34,Original,peach,4
+ResNet50,Original,apple,3
+MobileNetV2,Cropped,mango,3
+ResNet50,Original,mango,2
+ResNet34,Cropped,pear,2
+MobileNetV2,Original,peach,2
+MobileNetV2,Cropped,apple,1
+MobileNetV2,Original,lemon,1
+MobileNetV2,Original,doughnut,1
+ResNet34,Cropped,peach,1
+ResNet50,Cropped,peach,1

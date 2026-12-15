@@ -1,0 +1,11 @@
+rank,file,object_id,name,weight_g,kcal_per_100g,calories,image_path,similarity,relevant
+1,apple013S(4).JPG,apple013,apple,252.5,52,131.3,dataset/ecustfd/images/apple013S(4).JPG,0.93199253,True
+2,apple007S(2).JPG,apple007,apple,325.0,52,169.0,dataset/ecustfd/images/apple007S(2).JPG,0.91798574,True
+3,apple007S(3).JPG,apple007,apple,325.0,52,169.0,dataset/ecustfd/images/apple007S(3).JPG,0.9150593,True
+4,apple006S(2).JPG,apple006,apple,238.0,52,123.8,dataset/ecustfd/images/apple006S(2).JPG,0.91425705,True
+5,apple016S(23).JPG,apple016,apple,272.5,52,141.7,dataset/ecustfd/images/apple016S(23).JPG,0.90673774,True
+6,apple011S(4).JPG,apple011,apple,230.0,52,119.6,dataset/ecustfd/images/apple011S(4).JPG,0.90614283,True
+7,apple013S(3).JPG,apple013,apple,252.5,52,131.3,dataset/ecustfd/images/apple013S(3).JPG,0.905617,True
+8,apple013S(5).JPG,apple013,apple,252.5,52,131.3,dataset/ecustfd/images/apple013S(5).JPG,0.9051055,True
+9,tomato004S(19).JPG,tomato004,tomato,173.4,18,31.2,dataset/ecustfd/images/tomato004S(19).JPG,0.8978974,False
+10,peach001S(2).JPG,peach001,peach,103.8,39,40.5,dataset/ecustfd/images/peach001S(2).JPG,0.8961403,False

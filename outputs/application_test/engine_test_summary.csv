@@ -1,0 +1,7 @@
+Backbone,Scenario,Feature Dimension,Precision@5,Top-1 Calorie,Mean Calorie,Weighted Calorie,Status
+ResNet50,Original,2048,0.2,142.5,139.7,139.76486698225006,Passed
+ResNet50,Cropped,2048,1.0,142.0,137.82,137.83871623927243,Passed
+ResNet34,Original,512,0.0,84.5,88.82000000000001,88.77389309049056,Passed
+ResNet34,Cropped,512,1.0,133.3,135.8,135.82087860431372,Passed
+MobileNetV2,Original,1280,0.0,112.6,101.35999999999999,101.51857855044521,Passed
+MobileNetV2,Cropped,1280,1.0,138.0,141.32,141.27406329428067,Passed

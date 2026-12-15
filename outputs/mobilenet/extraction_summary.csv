@@ -1,0 +1,5 @@
+Backbone,Scenario,Data,Total Images,Feature Dimension,Extraction Time (s)
+MobileNetV2,Original,Database,2228,1280,34.54114539999864
+MobileNetV2,Original,Query,642,1280,10.641028599999117
+MobileNetV2,Cropped,Database,2228,1280,30.461182100003498
+MobileNetV2,Cropped,Query,642,1280,8.499780699999974

@@ -1,0 +1,5 @@
+Backbone,Scenario,Data,Total Images,Feature Dimension,Extraction Time (s)
+ResNet34,Original,Database,2228,512,63.42230749999908
+ResNet34,Original,Query,642,512,19.305197200001203
+ResNet34,Cropped,Database,2228,512,30.905202800000552
+ResNet34,Cropped,Query,642,512,8.732533300000796
